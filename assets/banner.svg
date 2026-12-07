@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1a"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0a0f1a"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+
+    <linearGradient id="pillGradient1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.05"/>
+    </linearGradient>
+    
+    <linearGradient id="pillGradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.15"/>
+      <stop opacity="0.05" offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+
+    <linearGradient id="pillGradient3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.15"/>
+      <stop opacity="0.05" offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+
+    <linearGradient id="pillGradient4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.15"/>
+      <stop opacity="0.05" offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+
+    <linearGradient id="pillGradient5" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.15"/>
+      <stop opacity="0.05" offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <!-- Glow filter for title -->
+    <filter id="titleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Node pulse animation -->
+    <style><![CDATA[
+      @keyframes pulse {
+        0%, 100% { opacity: 0.4; r: 3; }
+        50% { opacity: 1; r: 6; }
+      }
+      @keyframes flow {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -40; }
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+      }
+      @keyframes rotate {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes shimmer {
+        0% { opacity: 0.1; }
+        50% { opacity: 0.3; }
+        100% { opacity: 0.1; }
+      }
+      .animated-pill { animation: float 4s ease-in-out infinite; }
+      .pill-1 { animation-delay: 0s; }
+      .pill-2 { animation-delay: 0.8s; }
+      .pill-3 { animation-delay: 1.6s; }
+      .pill-4 { animation-delay: 2.4s; }
+      .pill-5 { animation-delay: 3.2s; }
+      .flow-path { animation: flow 2s linear infinite; }
+      .pulse-node { animation: pulse 2s ease-in-out infinite; }
+      .node-1 { animation-delay: 0s; }
+      .node-2 { animation-delay: 0.3s; }
+      .node-3 { animation-delay: 0.6s; }
+      .node-4 { animation-delay: 0.9s; }
+      .node-5 { animation-delay: 1.2s; }
+      .node-6 { animation-delay: 1.5s; }
+      .shimmer-bg { animation: shimmer 3s ease-in-out infinite; }
+    ]]></style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle animated grid pattern -->
+  <g class="shimmer-bg" opacity="0.03">
+    <pattern id="grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="280" fill="url(#grid)"/>
+  </g>
+
+  <!-- Animated network flow lines (background) -->
+  <g stroke-width="1.5" fill="none" opacity="0.15">
+    <!-- Horizontal flows -->
+    <path class="flow-path" d="M 50 60 Q 300 55 550 65 Q 800 75 1150 70" stroke="#22d3ee" stroke-dasharray="10 15"/>
+    <path class="flow-path" d="M 50 140 Q 300 145 550 135 Q 800 125 1150 130" stroke="#a855f7" stroke-dasharray="12 18" style="animation-delay: -1s;"/>
+    <path class="flow-path" d="M 50 220 Q 300 225 550 215 Q 800 205 1150 210" stroke="#f472b6" stroke-dasharray="8 12" style="animation-delay: -0.5s;"/>
+    
+    <!-- Vertical connectors -->
+    <path class="flow-path" d="M 200 60 Q 200 100 200 140" stroke="#22c55e" stroke-dasharray="6 10" style="animation-delay: -0.7s;"/>
+    <path class="flow-path" d="M 500 60 Q 500 100 500 140" stroke="#f59e0b" stroke-dasharray="6 10" style="animation-delay: -1.2s;"/>
+    <path class="flow-path" d="M 800 60 Q 800 100 800 140" stroke="#22d3ee" stroke-dasharray="6 10" style="animation-delay: -0.3s;"/>
+    <path class="flow-path" d="M 1000 140 Q 1000 180 1000 220" stroke="#a855f7" stroke-dasharray="6 10" style="animation-delay: -1.5s;"/>
+  </g>
+
+  <!-- Animated floating pills/cards (mid-ground) -->
+  <g class="animated-pill pill-1">
+    <rect x="60" y="20" width="160" height="36" rx="18" fill="url(#pillGradient1)" stroke="#22d3ee" stroke-width="1" opacity="0.6"/>
+    <text x="140" y="43" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#22d3ee" opacity="0.8">DEMAND FORECAST</text>
+  </g>
+  
+  <g class="animated-pill pill-2">
+    <rect x="980" y="15" width="150" height="36" rx="18" fill="url(#pillGradient2)" stroke="#a855f7" stroke-width="1" opacity="0.6"/>
+    <text x="1055" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#a855f7" opacity="0.8">INVENTORY OPT</text>
+  </g>
+
+  <g class="animated-pill pill-3">
+    <rect x="40" y="225" width="140" height="32" rx="16" fill="url(#pillGradient3)" stroke="#f472b6" stroke-width="1" opacity="0.6"/>
+    <text x="110" y="245" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#f472b6" opacity="0.8">LOGISTICS VIZ</text>
+  </g>
+
+  <g class="animated-pill pill-4">
+    <rect x="1020" y="225" width="140" height="32" rx="16" fill="url(#pillGradient4)" stroke="#22c55e" stroke-width="1" opacity="0.6"/>
+    <text x="1090" y="245" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#22c55e" opacity="0.8">NETWORK GRAPH</text>
+  </g>
+
+  <g class="animated-pill pill-5">
+    <rect x="530" y="230" width="140" height="30" rx="15" fill="url(#pillGradient5)" stroke="#f59e0b" stroke-width="1" opacity="0.6"/>
+    <text x="600" y="248" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#f59e0b" opacity="0.8">COST-TO-SERVE</text>
+  </g>
+
+  <!-- Animated network nodes (mid-ground) -->
+  <g fill="none">
+    <circle class="pulse-node node-1" cx="200" cy="60" r="4" stroke="#22d3ee" stroke-width="2" opacity="0.6"/>
+    <circle class="pulse-node node-2" cx="350" cy="85" r="3.5" stroke="#a855f7" stroke-width="2" opacity="0.6"/>
+    <circle class="pulse-node node-3" cx="500" cy="60" r="4" stroke="#22c55e" stroke-width="2" opacity="0.6"/>
+    <circle class="pulse-node node-4" cx="650" cy="85" r="3.5" stroke="#f59e0b" stroke-width="2" opacity="0.6"/>
+    <circle class="pulse-node node-5" cx="800" cy="60" r="4" stroke="#f472b6" stroke-width="2" opacity="0.6"/>
+    <circle class="pulse-node node-6" cx="950" cy="85" r="3.5" stroke="#22d3ee" stroke-width="2" opacity="0.6"/>
+    
+    <!-- Lower row nodes -->
+    <circle class="pulse-node node-1" cx="200" cy="200" r="3.5" stroke="#a855f7" stroke-width="1.5" opacity="0.5" style="animation-delay: 0.2s;"/>
+    <circle class="pulse-node node-3" cx="500" cy="220" r="3" stroke="#22c55e" stroke-width="1.5" opacity="0.5" style="animation-delay: 0.5s;"/>
+    <circle class="pulse-node node-5" cx="800" cy="200" r="3.5" stroke="#f59e0b" stroke-width="1.5" opacity="0.5" style="animation-delay: 0.8s;"/>
+    <circle class="pulse-node node-2" cx="1000" cy="200" r="3" stroke="#22d3ee" stroke-width="1.5" opacity="0.5" style="animation-delay: 1.1s;"/>
+  </g>
+
+  <!-- Subtle particle float (background) -->
+  <g opacity="0.08">
+    <circle cx="100" cy="120" r="1.5" fill="#22d3ee">
+      <animate attributeName="cy" values="120;110;120" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.08;0.2;0.08" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="300" cy="180" r="1" fill="#a855f7">
+      <animate attributeName="cy" values="180;170;180" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.08;0.2;0.08" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="700" cy="150" r="1.5" fill="#22c55e">
+      <animate attributeName="cy" values="150;140;150" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.08;0.2;0.08" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1100" cy="100" r="1" fill="#f472b6">
+      <animate attributeName="cy" values="100;90;100" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.08;0.2;0.08" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- FOREGROUND: Title and Subtitle (always on top) -->
+  <g filter="url(#titleGlow)">
+    <text x="600" y="115" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" letter-spacing="-0.5px" fill="url(#titleGradient)">
+      Awesome-Supply-Chain-Analytics
+    </text>
+  </g>
+
+  <text x="600" y="165" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" letter-spacing="0.5px" fill="url(#subtitleGradient)">
+    Curated SaaS &amp; Open-Source Tools for End-to-End Supply Chain Intelligence
+  </text>
+
+  <!-- Decorative accent line under title -->
+  <g opacity="0.4">
+    <path d="M 450 175 Q 600 165 750 175" fill="none" stroke="url(#titleGradient)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="600" cy="175" r="3" fill="url(#titleGradient)"/>
+  </g>
+</svg>

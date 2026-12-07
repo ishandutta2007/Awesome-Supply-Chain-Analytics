@@ -1,6 +1,16 @@
-# Awesome-Supply-Chain-Analytics
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome-Supply-Chain-Analytics Banner" width="100%">
+</p>
 
-## Top Supply Chain Analytics Tools Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome-Supply-Chain-Analytics
+
+## 📦 Top Supply Chain Analytics Tools Ecosystem
 
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**
@@ -22,21 +32,21 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#open-source-github-projects)
+- [🤝 How to Contribute](#how-to-contribute)
+- [⚠️ Disclaimer](#disclaimer)
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Supply Chain Analytics & Planning software market is estimated at **$8.5B–$12.2B in 2026** (core SCM analytics segment at **$3.1B–$4.8B**), growing at a **14%–18% CAGR** driven by post-pandemic resilience investments, AI/ML adoption, and ESG reporting mandates. The sector is **highly concentrated at the top** — dominated by hyperscale ERP/SCM suites (Oracle, SAP, Kinaxis, Blue Yonder, Coupa) capturing ~65% of enterprise spend — while retaining **pockets of fragmentation** among visibility specialists (project44, FourKites), niche planning challengers (o9, Logility), and open-source data stack components (dbt, DuckDB, Superset) that enable composable DIY control towers.
 
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Company Size (Revenue / Valuation) | Starting Pricing | Free Tier / Trial Limits |
 | :--- | :--- | :--- | :--- | :--- |
@@ -52,7 +62,7 @@ The global Supply Chain Analytics & Planning software market is estimated at **$
 | **[FourKites](https://fourkites.com)** | Real-time supply chain visibility and analytics solution offering lane-level transit insights, yard/dock bottlenecks, and predictive delay scoring. | **$1.2B valuation** (2022 Series D, TPG); **$150M+ ARR** (2025 est.) | **~$0.10–$0.20 per tracked shipment** (tiered: <5K ~$1,500/mo min; 20K+ ~$0.08/shipment); **$3,000/month** platform fee | **Free tier: 50 shipments/month forever** (real-time tracking, 14-day history, 2 carriers). **45-day full trial** (unlimited, all modes, predictive delay, yard visibility). |
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 Sorted by GitHub Stars (descending):
 
@@ -134,7 +144,7 @@ Sorted by GitHub Stars (descending):
 **🧩 Frameworks for building custom systems**: Combine **Airbyte + dbt Core + DuckDB / ClickHouse** (supply chain data ingestion & KPI modeling), **Stockpyl + SimPy + Nixtla StatsForecast** (inventory, simulation & forecast analytics), **Neo4j + Kepler.gl** (multi-tier supplier graph & geospatial freight visualization), and **Apache Superset** or **Evidence** (executive S&OP & OTIF dashboards) for a complete open-source Supply Chain Analytics stack.
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 1. Fork the repo.
@@ -142,9 +152,26 @@ Sorted by GitHub Stars (descending):
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Pricing, features, and free-tier details change frequently; verify on vendor sites before making decisions.
 - Open-source projects vary in maintenance status, license, and production readiness; evaluate before adopting.
 - Commercial platforms have their own terms, pricing, and review policies—check current offerings on official sites.
+
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/vvg?repos=ishandutta2007/Awesome-Supply-Chain-Analytics&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Supply-Chain-Analytics&type=date&legend=top-left)
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Supply-Chain-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Supply-Chain-Analytics&type=date&legend=top-left)
+
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Supply-Chain-Analytics**! If you found this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your supply chain & analytics community
+- ☕ **[Buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
