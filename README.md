@@ -64,81 +64,81 @@ The global Supply Chain Analytics & Planning software market is estimated at **$
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub Stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-grade open-source business intelligence platform ideal for building interactive Supply Chain Control Tower dashboards, OTIF scorecards, and geospatial freight maps.
 
-- **[Grafana](https://github.com/grafana/grafana)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Leading open-source real-time observability and analytics platform used to monitor live IoT cold-chain telemetry, warehouse throughput, and fleet GPS metrics.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   User-friendly open-source BI and analytics tool enabling operations and procurement teams to query ERP/WMS databases for inventory turns, lead times, and stockout alerts.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Blazing-fast open-source columnar OLAP database capable of real-time analytical aggregation across billions of IoT sensor events, GPS pings, and order milestones.
 
-- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   Ultra-fast in-process analytical SQL database widely used by supply chain data scientists to analyze millions of SKU transactions, shipping manifests, and Parquet logs locally.
 
-- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   Open-source ELT data integration platform with hundreds of connectors for consolidating SAP/Odoo/ERPNext, Shopify, carrier APIs, and warehouse logs into a single data warehouse.
 
-- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Industry-standard analytics engineering framework for transforming raw ERP, WMS, and TMS tables into standardized supply chain data marts (OTIF, ABC-XYZ, DIO).
 
-- **[Neo4j Community Edition](https://github.com/neo4j/neo4j)** [![GitHub Stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
+- **[Neo4j Community Edition](https://github.com/neo4j/neo4j)** [![GitHub_Stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
   Leading open-source graph database used to model multi-tier supplier networks, Bill of Materials (BOM) dependencies, and single-point-of-failure risk propagation.
 
-- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-driven open-source BI framework combining SQL and Markdown to publish clean, version-controlled S&OP reviews, supplier scorecards, and cost-to-serve reports.
 
-- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
+- **[Apache NiFi](https://github.com/apache/nifi)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/nifi?style=social&color=white)](https://github.com/apache/nifi/stargazers)  
   Flow-based data integration platform for building auditable ETL pipelines ingesting EDI (X12/EDIFACT), carrier webhooks, and warehouse RFID events.
 
-- **[Google OR-Tools](https://github.com/google/or-tools)** [![GitHub Stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
+- **[Google OR-Tools](https://github.com/google/or-tools)** [![GitHub_Stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
   Premier open-source operations research suite used for network flow analysis, cost-to-serve optimization, vehicle routing, and container bin-packing analytics.
 
-- **[NetworkX](https://github.com/networkx/networkx)** [![GitHub Stars](https://img.shields.io/github/stars/networkx/networkx?style=social&color=white)](https://github.com/networkx/networkx/stargazers)  
+- **[NetworkX](https://github.com/networkx/networkx)** [![GitHub_Stars](https://img.shields.io/github/stars/networkx/networkx?style=social&color=white)](https://github.com/networkx/networkx/stargazers)  
   Foundational open-source Python graph analytics library for analyzing supply chain network centrality, shortest paths, resilience, and bottleneck nodes.
 
-- **[Odoo (Inventory, Purchase & Reporting Suite)](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Inventory, Purchase & Reporting Suite)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP providing built-in operational reporting across stock valuation, warehouse moves, vendor lead times, and manufacturing OEE.
 
-- **[LightGBM](https://github.com/microsoft/LightGBM)** [![GitHub Stars](https://img.shields.io/github/stars/microsoft/LightGBM?style=social&color=white)](https://github.com/microsoft/LightGBM/stargazers)  
+- **[LightGBM](https://github.com/microsoft/LightGBM)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/LightGBM?style=social&color=white)](https://github.com/microsoft/LightGBM/stargazers)  
   Gradient-boosted machine learning framework for predicting carrier transit delays, supplier defect rates, and SKU demand with high accuracy and speed.
 
-- **[Darts](https://github.com/unit8co/darts)** [![GitHub Stars](https://img.shields.io/github/stars/unit8co/darts?style=social&color=white)](https://github.com/unit8co/darts/stargazers)  
+- **[Darts](https://github.com/unit8co/darts)** [![GitHub_Stars](https://img.shields.io/github/stars/unit8co/darts?style=social&color=white)](https://github.com/unit8co/darts/stargazers)  
   Unified Python library for time-series forecasting and anomaly detection enabling supply chain analysts to model seasonality, promotions, and lead-time anomalies.
 
-- **[Nixtla StatsForecast](https://github.com/Nixtla/statsforecast)** [![GitHub Stars](https://img.shields.io/github/stars/Nixtla/statsforecast?style=social&color=white)](https://github.com/Nixtla/statsforecast/stargazers)  
+- **[Nixtla StatsForecast](https://github.com/Nixtla/statsforecast)** [![GitHub_Stars](https://img.shields.io/github/stars/Nixtla/statsforecast?style=social&color=white)](https://github.com/Nixtla/statsforecast/stargazers)  
   High-speed open-source statistical forecasting and anomaly detection library (AutoARIMA, AutoETS, Croston) for evaluating SKU demand patterns and forecast bias.
 
-- **[ERPNext (Frappe Analytics & Stock Reports)](https://github.com/frappe/erpnext)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Analytics & Stock Reports)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP featuring native stock ageing, projected quantity, supplier-wise sales/purchase analytics, and landed-cost reporting.
 
-- **[Great Expectations](https://github.com/great-expectations/great_expectations)** [![GitHub Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+- **[Great Expectations](https://github.com/great-expectations/great_expectations)** [![GitHub_Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
   Open-source data quality framework used to validate master data hygiene (SKU dimensions, supplier lead times, unit-of-measure conversions) before analytics runs.
 
-- **[Pyomo](https://github.com/Pyomo/pyomo)** [![GitHub Stars](https://img.shields.io/github/stars/Pyomo/pyomo?style=social&color=white)](https://github.com/Pyomo/pyomo/stargazers)  
+- **[Pyomo](https://github.com/Pyomo/pyomo)** [![GitHub_Stars](https://img.shields.io/github/stars/Pyomo/pyomo?style=social&color=white)](https://github.com/Pyomo/pyomo/stargazers)  
   Python mathematical optimization modeling language applied to supply chain network design and multi-echelon cost analysis.
 
-- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub Stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
+- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub_Stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
   High-performance open-source geospatial analytics web application built on deck.gl for visualizing massive freight origin-destination flows, fleet GPS traces, and warehouse coverage.
 
-- **[Apache Sedona](https://github.com/apache/sedona)** [![GitHub Stars](https://img.shields.io/github/stars/apache/sedona?style=social&color=white)](https://github.com/apache/sedona/stargazers)  
+- **[Apache Sedona](https://github.com/apache/sedona)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/sedona?style=social&color=white)](https://github.com/apache/sedona/stargazers)  
   Cluster computing framework for processing large-scale spatial data in Spark/Flink/DuckDB—ideal for geofence dwell-time analytics and regional lane clustering.
 
-- **[Stockpyl](https://github.com/Stockpyl/stockpyl)** [![GitHub Stars](https://img.shields.io/github/stars/Stockpyl/stockpyl?style=social&color=white)](https://github.com/Stockpyl/stockpyl/stargazers)  
+- **[Stockpyl](https://github.com/Stockpyl/stockpyl)** [![GitHub_Stars](https://img.shields.io/github/stars/Stockpyl/stockpyl?style=social&color=white)](https://github.com/Stockpyl/stockpyl/stargazers)  
   Dedicated open-source Python package for supply chain inventory analytics and optimization implementing EOQ, newsvendor, (s, S), and multi-echelon (MEIO) models.
 
-- **[SimPy](https://github.com/simpy/simpy)** [![GitHub Stars](https://img.shields.io/github/stars/simpy/simpy?style=social&color=white)](https://github.com/simpy/simpy/stargazers)  
+- **[SimPy](https://github.com/simpy/simpy)** [![GitHub_Stars](https://img.shields.io/github/stars/simpy/simpy?style=social&color=white)](https://github.com/simpy/simpy/stargazers)  
   Process-based discrete-event simulation library in Python widely used to build supply chain digital twins, simulate port/warehouse queues, and stress-test inventory policies.
 
-- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Modern relational spreadsheet with Python formulas ideal for interactive ABC-XYZ segmentation and what-if cost calculators.
 
-- **[OpenBoxes](https://github.com/openboxes/openboxes)** [![GitHub Stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
+- **[OpenBoxes](https://github.com/openboxes/openboxes)** [![GitHub_Stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
   Open-source supply chain and inventory management featuring consumption analytics, expiration tracking, and stockout reporting.
 
 **🧩 Frameworks for building custom systems**: Combine **Airbyte + dbt Core + DuckDB / ClickHouse** (supply chain data ingestion & KPI modeling), **Stockpyl + SimPy + Nixtla StatsForecast** (inventory, simulation & forecast analytics), **Neo4j + Kepler.gl** (multi-tier supplier graph & geospatial freight visualization), and **Apache Superset** or **Evidence** (executive S&OP & OTIF dashboards) for a complete open-source Supply Chain Analytics stack.
